@@ -27,15 +27,7 @@
 ## GitHub
 
 <div align="center">
-  <img src="./metrics.base.svg" alt="Сводная статистика GitHub" width="100%"/>
-</div>
-
-### График активности
-
-<div align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mesheni&custom_title=Моя%20активность%20на%20GitHub&hide_border=true&bg_color=ffffff&color=24292e&line=0366d6&point=24292e" alt="График активности mesheni на GitHub" width="100%"/>
-  </a>
+  <img src="./metrics.base.svg" alt="Сводная статистика GitHub" width="50%"/>
 </div>
 
 Буду рад новым знакомствам и обсуждению проектов!
